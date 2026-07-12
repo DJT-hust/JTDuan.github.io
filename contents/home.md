@@ -1,20 +1,10 @@
-[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
-
-I'm currently pursuing a Master's degree in XX at the Department of XX, XX University, XX.
+I am currently a PhD student at the Department of Electrical Engineering, City Univerty of Hong Kong. My research interests lie broadly in optimization in renewable power systems, with a focus on Learning-based methods for optimal operations in data-center--power-system coordinated system, and the electrical vehicle charging scheduling problem.
 
 #### Email  
-<code>XX@XX.XX</code>  
-<code>XX@XX.XX</code>
+<code>duanjuntao1@outlook.com</code>
 
 #### Education  
-**XX University**, Master of XX (XX – XX)  
-• GPA: XX/XX  
+**Huazhong University of Science and Technology**, Master of Engineering (2022.9 – 2025.6)
 
-**XX University**, Exchange student <br>  
-• As a XX, represented my college as an outstanding student for a XX exchange program.  
+**Huazhong University of Science and Technology**, Bachelor of Engineering (2018.9 – 2022.6)
 
-**XX University**, Honours Bachelor of XX (XX – XX)  
-• GPA: XX/XX (top XX%)  
-
-#### Research Interests  
-XX, XX, XX, XX.

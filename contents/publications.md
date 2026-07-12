@@ -1,6 +1,5 @@
-- XXXXXXX论文
-
-- XXXXXXX论文
-
-- XXXXXXX论文
-
+- **Juntao Duan**, Yuanzheng Li, et al., "Statistical Feasibility Robust Optimization with Polyhedron Uncertainty Set for Hydrogen-Data Center Microgrid Operations," in IEEE Transactions on Automation Science and Engineering,  vol. 22, pp. 9884-9902, 2025.
+- Yuanzheng Li, **Juntao Duan**, et al., "Online Multi-Objective Optimization for Electric Vehicle Charging Station Operation," in IEEE Transactions on Transportation Electrification, vol. 10, no. 4, pp. 8640-8655, 2024.
+- Yuanzheng Li, **Juntao Duan**, et al., "A systems engineering approach to enhance utilization of renewable energy", Nature Reviews Electrical Engineering, pp. 1–2, 2026.
+- Yuanzheng Li, Yizhou Ding, Shangyang He, Fei Hu, **Juntao Duan**, et al., "Artificial Intelligence-Based Methods for Renewable Power System Operation," in Nature Review Electrical Engineering, volume 1, issue 2, pp. 163–179, 2024.
+- Yuanzheng Li, Zhixian Ni, **Juntao Duan**, et al., "Demand Response Scheduling of Major Energy-consuming Enterprises Based on a High Proportion of Renewable Energy Power Grid," in Acta Automatica Sinica, volume 49, issue 4, pp. 754-768, 2023. (In Chinese.)
