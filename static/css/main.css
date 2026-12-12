@@ -109,6 +109,8 @@ section .main-body{
 
 
 #home,
-#publications {
+#publications,
+#experience,
+#awards {
     scroll-margin-top: 4.5rem;
 }
