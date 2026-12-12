@@ -2,14 +2,18 @@
 
 **Live site:** [djt-hust.github.io/JTDuan.github.io/](https://djt-hust.github.io/JTDuan.github.io/)
 
-This repository is a GitHub Pages **project site**, so its public URL includes the repository name. The account-level URL, `https://djt-hust.github.io/`, would require a separate repository named `DJT-hust.github.io`.
+## Update the homepage
 
-## Edit and preview
+Edit the Markdown file for the section you want to change:
 
-- Edit the biography, contact details, education, or publications in [`index.html`](index.html). The old `contents/` files are retained for reference; the site no longer loads them at runtime.
-- Keep local asset paths relative (for example, `static/assets/img/photo.jpg`) so they resolve under the project URL.
-- Preview locally with `python -m http.server 8000` from the repository root, then open [localhost:8000](http://localhost:8000/). The page has no build step, and the main content renders with JavaScript disabled.
-- GitHub Pages can serve this site directly from `main` → `/(root)`.
+- [Biography, contact details, and education](contents/home.md)
+- [Publications](contents/publications.md)
+- [Experience](contents/experience.md)
+- [Awards](contents/awards.md)
+
+Commit and push to `main`. GitHub Pages builds the homepage with Jekyll from `main` → `/(root)` and publishes the generated HTML. Check [Actions](https://github.com/DJT-hust/JTDuan.github.io/actions) for deployment status. There is no need to edit `index.html` for content changes. It controls layout, not section text, and visitors do not need JavaScript to load the text.
+
+Use relative links for repository assets (for example, `static/assets/img/photo.jpg`), or full HTTPS URLs for external links. An empty experience or awards file hides that section and its navigation link. Keep `.nojekyll` absent so GitHub Pages runs Jekyll.
 
 ## Credits
 
