@@ -5,9 +5,9 @@ I am currently a PhD student in the Department of Electrical Engineering at City
 - [jt.duan@my.cityu.edu.hk](mailto:jt.duan@my.cityu.edu.hk)
 
 #### Education  
-**City University of Hong Kong**, PhD of Engineering (2026.1-Now)
+- **City University of Hong Kong**, PhD of Engineering (2026.1-Now)
 
-**Huazhong University of Science and Technology**, Master of Engineering (2022.9 – 2025.6)
+- **Huazhong University of Science and Technology**, Master of Engineering (2022.9 – 2025.6)
 
-**Huazhong University of Science and Technology**, Bachelor of Engineering (2018.9 – 2022.6)
+- **Huazhong University of Science and Technology**, Bachelor of Engineering (2018.9 – 2022.6)
 
