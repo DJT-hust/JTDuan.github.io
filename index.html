@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Academic Webpage" />
-    <meta name="author" content="yixin0313" />
-    <title id="title"></title>
+    <meta name="description" content="Juntao Duan’s academic homepage, with research interests, education, and publications." />
+    <meta name="author" content="Juntao Duan" />
+    <title>Juntao Duan's Homepage</title>
 
     <!-- Icon -->
     <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
@@ -28,54 +28,14 @@
     <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
     <link type="text/css" href="static/css/main.css" rel="stylesheet" />
 
-    <!-- Bootstrap core JS-->
-    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-    <!-- For Compatability -->
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-
-    <!-- Markdown -->
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-
-    <!-- Mathematics -->
-    <script>
-        // See https://docs.mathjax.org/en/latest/index.html for more details.
-        MathJax = {
-            tex: {
-                packages: {},              // extensions to use
-                inlineMath: [              // start/end delimiter pairs for in-line math
-                    ['$', '$'],
-                    ['\\(', '\\)']
-                ],
-                displayMath: [             // start/end delimiter pairs for display math
-                    ['$$', '$$'],
-                    ['\\[', '\\]']
-                ],
-                processEscapes: false,      // use \$ to produce a literal dollar sign
-                processEnvironments: true, // process \begin{xxx}...\end{xxx} outside math mode
-                processRefs: true,         // process \ref{...} outside of math mode
-                digits: /^(?:[0-9]+(?:\{,\}[0-9]{3})*(?:\.[0-9]*)?|\.[0-9]+)/,    // pattern for recognizing numbers
-                tags: 'all',              // or 'ams' or 'all'
-                tagSide: 'right',          // side for \tag macros
-                tagIndent: '0.8em',        // amount to indent tags
-                useLabelIds: true,         // use label name rather than tag for ids
-                maxMacros: 10000,          // maximum number of macro substitutions per expression
-                maxBuffer: 5 * 1024,       // maximum size for the internal TeX string (5K)
-                // baseURL:                   // URL for use with links to tags (when there is a <base> tag in effect)
-                // (document.getElementsByTagName('base').length === 0) ? '' : String(document.location).replace(/#.*$/, ''),
-                formatError:               // function called when TeX syntax errors occur
-                    (jax, err) => jax.formatError(err)
-            }
-        };
-    </script>
-    <script type="text/javascript" id="MathJax-script"
-        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-    <script type="text/javascript" id="MathJax-script" async
-        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <!-- Core JS-->
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
+    <noscript>
+        <style>
+            #navbarResponsive { display: block; }
+            .navbar-toggler { display: none; }
+        </style>
+    </noscript>
+    <script src="static/js/bootstrap.bundle.min.js" defer></script>
+    <script src="static/js/scripts.js" defer></script>
 
 </head>
 
@@ -83,8 +43,7 @@
     <!-- Navigation-->
     <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
         <div class="container px-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
-            <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
+            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top">Juntao Duan</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
                 aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                 MENU
@@ -103,80 +62,65 @@
         </div>
     </nav>
 
-    <!-- Top Section -->
-    <section class="top-section" style="background-image: url('static/assets/img/background.jpeg');">
-        <div class="top-section-content">
-            <div class="container px-5">
-                <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt"></h2>
-            </div>
-        </div>
-    </section>
-    <!-- Top Section -->
+    <div class="top-section" style="background-image: url('static/assets/img/background.jpeg');" aria-hidden="true"></div>
 
     <!-- Photo -->
     <div class="container px-5">
         <div id="avatar">
-            <img class="shadow" src="static/assets/img/photo.jpg">
+            <img class="shadow" src="static/assets/img/photo.jpg" alt="Portrait of Juntao Duan">
         </div>
     </div>
     <!-- Photo -->
 
-    <!-- Home -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
-        <div class="container px-5">
-            <header>
-                <h2 id="home-subtitle"> </h2>
-                <!-- <span class="bi bi-list"></span> -->
-            </header>
-            <div class="main-body" id="home-md"></div>
-        </div>
-    </section>
-    <!-- Home -->
+    <main>
+        <!-- Home -->
+        <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
+            <div class="container px-5">
+                <header>
+                    <h1 id="home-subtitle" class="h2">Juntao Duan&ensp;|&ensp;<span lang="zh">段钧韬</span></h1>
+                </header>
+                <div class="main-body" id="home-md">
+                    <p>I am currently a PhD student in the Department of Electrical Engineering at City University of Hong Kong. My research focuses on optimization in renewable power systems, particularly learning-based methods for coordinated data center and power system operation and electric vehicle charging scheduling.</p>
+                    <h4>Email</h4>
+                    <p><a href="mailto:duanjuntao1@outlook.com">duanjuntao1@outlook.com</a></p>
+                    <h4>Education</h4>
+                    <p><strong>Huazhong University of Science and Technology</strong>, Master of Engineering (2022.9 – 2025.6)</p>
+                    <p><strong>Huazhong University of Science and Technology</strong>, Bachelor of Engineering (2018.9 – 2022.6)</p>
+                </div>
+            </div>
+        </section>
+        <!-- Home -->
 
-    <!-- Awards -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
-        <div class="container px-5">
-            <header>
-                <h2 id="awards-subtitle"><i class="bi bi-award-fill"></i>AWARDS </h2>
-            </header>
-            <div class="main-body" id="awards-md"></div>
+        <!-- Publications -->
+        <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
+            <div class="container px-5">
+                <header>
+                    <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;PUBLICATIONS</h2>
+                </header>
+                <div class="main-body" id="publications-md">
+                    <ul>
+                    <li><strong>Juntao Duan</strong>, Yuanzheng Li, et al., &quot;Statistical Feasibility Robust Optimization with Polyhedron Uncertainty Set for Hydrogen-Data Center Microgrid Operations,&quot; in IEEE Transactions on Automation Science and Engineering,  vol. 22, pp. 9884-9902, 2025.</li>
+                    <li>Yuanzheng Li, <strong>Juntao Duan</strong>, et al., &quot;Online Multi-Objective Optimization for Electric Vehicle Charging Station Operation,&quot; in IEEE Transactions on Transportation Electrification, vol. 10, no. 4, pp. 8640-8655, 2024.</li>
+                    <li>Yuanzheng Li, <strong>Juntao Duan</strong>, et al., &quot;A systems engineering approach to enhance utilization of renewable energy&quot;, Nature Reviews Electrical Engineering, pp. 1–2, 2026.</li>
+                    <li>Yuanzheng Li, Yizhou Ding, Shangyang He, Fei Hu, <strong>Juntao Duan</strong>, et al., &quot;Artificial Intelligence-Based Methods for Renewable Power System Operation,&quot; in Nature Review Electrical Engineering, volume 1, issue 2, pp. 163–179, 2024.</li>
+                    <li>Yuanzheng Li, Zhixian Ni, <strong>Juntao Duan</strong>, et al., &quot;Demand Response Scheduling of Major Energy-consuming Enterprises Based on a High Proportion of Renewable Energy Power Grid,&quot; in Acta Automatica Sinica, volume 49, issue 4, pp. 754-768, 2023. (In Chinese.)</li>
+                    </ul>
+                </div>
 
-        </div>
-    </section>
-    <!-- Awards -->
-
-    <!-- Experience -->
-    <section class="bg-gradient-primary-to-secondary-dark mt5 md5" id="experience">
-        <div class="container px-5">
-            <header>
-                <h2 id="experience-subtitle"><i class="bi bi-briefcase-fill"></i> EXPERIENCE </h2>
-            </header>
-            <div class="main-body" id="experience-md"></div>
-        </div>
-    </section>
-    <!-- Experience -->
-
-    <!-- Publications -->
-    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
-        <div class="container px-5">
-            <header>
-                <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;PUBLICATIONS</h2>
-            </header>
-            <div class="main-body" id="publications-md"></div>
-
-        </div>
-    </section>
-    <!-- Publications  -->
+            </div>
+        </section>
+        <!-- Publications -->
+    </main>
 
     <!-- Footer-->
     <footer class="bg-bottom text-center py-5">
         <div class="container px-5">
             <div class="text-white-50 small">
-                <div id="copyright-text" class="mb-2"></div>
-                <a id="github-link" href="https://github.com/senli1073">Github</a>
+                <div id="copyright-text" class="mb-2">&copy; Juntao Duan 2026. All Rights Reserved.</div>
+                <a id="github-link" href="https://github.com/DJT-hust">GitHub</a>
                 <span class="mx-1">&middot;</span>
                 <a id="license-link"
-                    href="https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE">License</a>
+                    href="https://github.com/DJT-hust/JTDuan.github.io/blob/main/LICENSE">License</a>
             </div>
         </div>
     </footer>
