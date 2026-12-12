@@ -85,28 +85,76 @@ section .main-body{
 }
 
 
-#avatar {
-    position: relative;
-    height: 0;
-    top:min(-65px,max(-100px,calc(-1*100vw/12)));
-    max-width: 55em;
-    margin: 0 1.5rem 0 0;
-    float: right;
-    z-index: 9000;
+.profile-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 clamp(1.25rem, 4vw, 3rem);
+    align-items: start;
 }
 
-#avatar img {
-    height: max(130px,min(200px,calc(100vw/6)));
-    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+.profile-copy {
+    grid-area: 1 / 1;
+}
+
+.profile-photo {
+    grid-area: 1 / 2;
+    justify-self: end;
+    position: relative;
+    z-index: 1;
+    margin-top: calc(-5rem - clamp(65px, 8.333vw, 100px));
+}
+
+.profile-photo img {
+    display: block;
+    width: auto;
+    height: clamp(130px, 16.667vw, 200px);
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.profile-links {
+    display: flex;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-top: 0.85rem;
+}
+
+.profile-link {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: #344bd0;
+    background: #e9edff;
+}
+
+.profile-link:hover {
+    color: #2335a5;
+    background: #dce4ff;
+}
+
+.profile-link:focus-visible {
+    outline: 2px solid #344bd0;
+    outline-offset: 3px;
 }
 
 @media screen and (max-width: 991px) {
-    #avatar {
-        margin: 0;
+    .profile-intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .profile-photo {
+        grid-area: 1 / 1;
+        justify-self: center;
+        max-width: 100%;
+        margin-bottom: 1.25rem;
+    }
+
+    .profile-copy {
+        grid-area: 2 / 1;
     }
 }
-
-
 
 #home,
 #publications,
