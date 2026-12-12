@@ -1,3 +1,12 @@
+---
+layout: null
+---
+{% capture home_source %}{% include_relative contents/home.md %}{% endcapture %}
+{% capture publications_source %}{% include_relative contents/publications.md %}{% endcapture %}
+{% capture experience_source %}{% include_relative contents/experience.md %}{% endcapture %}
+{% capture awards_source %}{% include_relative contents/awards.md %}{% endcapture %}
+{% assign experience_body = experience_source | strip %}
+{% assign awards_body = awards_source | strip %}
 <!DOCTYPE html>
 <html lang="en">
 
@@ -57,6 +66,16 @@
                     <li class="nav-item">
                         <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
                     </li>
+                    {% unless experience_body == empty %}
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#experience">EXPERIENCE</a>
+                    </li>
+                    {% endunless %}
+                    {% unless awards_body == empty %}
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#awards">AWARDS</a>
+                    </li>
+                    {% endunless %}
                 </ul>
             </div>
         </div>
@@ -80,12 +99,7 @@
                     <h1 id="home-subtitle" class="h2">Juntao Duan&ensp;|&ensp;<span lang="zh">段钧韬</span></h1>
                 </header>
                 <div class="main-body" id="home-md">
-                    <p>I am currently a PhD student in the Department of Electrical Engineering at City University of Hong Kong. My research focuses on optimization in renewable power systems, particularly learning-based methods for coordinated data center and power system operation and electric vehicle charging scheduling.</p>
-                    <h4>Email</h4>
-                    <p><a href="mailto:duanjuntao1@outlook.com">duanjuntao1@outlook.com</a></p>
-                    <h4>Education</h4>
-                    <p><strong>Huazhong University of Science and Technology</strong>, Master of Engineering (2022.9 – 2025.6)</p>
-                    <p><strong>Huazhong University of Science and Technology</strong>, Bachelor of Engineering (2018.9 – 2022.6)</p>
+{{ home_source | markdownify }}
                 </div>
             </div>
         </section>
@@ -98,18 +112,38 @@
                     <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;PUBLICATIONS</h2>
                 </header>
                 <div class="main-body" id="publications-md">
-                    <ul>
-                    <li><strong>Juntao Duan</strong>, Yuanzheng Li, et al., &quot;Statistical Feasibility Robust Optimization with Polyhedron Uncertainty Set for Hydrogen-Data Center Microgrid Operations,&quot; in IEEE Transactions on Automation Science and Engineering,  vol. 22, pp. 9884-9902, 2025.</li>
-                    <li>Yuanzheng Li, <strong>Juntao Duan</strong>, et al., &quot;Online Multi-Objective Optimization for Electric Vehicle Charging Station Operation,&quot; in IEEE Transactions on Transportation Electrification, vol. 10, no. 4, pp. 8640-8655, 2024.</li>
-                    <li>Yuanzheng Li, <strong>Juntao Duan</strong>, et al., &quot;A systems engineering approach to enhance utilization of renewable energy&quot;, Nature Reviews Electrical Engineering, pp. 1–2, 2026.</li>
-                    <li>Yuanzheng Li, Yizhou Ding, Shangyang He, Fei Hu, <strong>Juntao Duan</strong>, et al., &quot;Artificial Intelligence-Based Methods for Renewable Power System Operation,&quot; in Nature Review Electrical Engineering, volume 1, issue 2, pp. 163–179, 2024.</li>
-                    <li>Yuanzheng Li, Zhixian Ni, <strong>Juntao Duan</strong>, et al., &quot;Demand Response Scheduling of Major Energy-consuming Enterprises Based on a High Proportion of Renewable Energy Power Grid,&quot; in Acta Automatica Sinica, volume 49, issue 4, pp. 754-768, 2023. (In Chinese.)</li>
-                    </ul>
+{{ publications_source | markdownify }}
                 </div>
 
             </div>
         </section>
         <!-- Publications -->
+        {% unless experience_body == empty %}
+        <section class="bg-gradient-primary-to-secondary-light" id="experience">
+            <div class="container px-5">
+                <header>
+                    <h2><i class="bi bi-briefcase-fill" aria-hidden="true"></i>&nbsp;EXPERIENCE</h2>
+                </header>
+                <div class="main-body" id="experience-md">
+{{ experience_source | markdownify }}
+                </div>
+            </div>
+        </section>
+        {% endunless %}
+
+        {% unless awards_body == empty %}
+        <section class="bg-gradient-primary-to-secondary-gray" id="awards">
+            <div class="container px-5">
+                <header>
+                    <h2><i class="bi bi-award-fill" aria-hidden="true"></i>&nbsp;AWARDS</h2>
+                </header>
+                <div class="main-body" id="awards-md">
+{{ awards_source | markdownify }}
+                </div>
+            </div>
+        </section>
+        {% endunless %}
+
     </main>
 
     <!-- Footer-->
