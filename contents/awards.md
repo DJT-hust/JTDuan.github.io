@@ -1,2 +1,2 @@
-- Honorable Bechalor @2022 HUST
+- Honorable Bachelor @2022 HUST
 - National Scholarship @2024 HUST
