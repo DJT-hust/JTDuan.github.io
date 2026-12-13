@@ -1,8 +1,8 @@
 I am a Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong, supervised by Prof. Zhao Yang Dong. I earned my bachelor's degree in Automation in 2022 and my master's degree in Control Science and Engineering in 2025 from Huazhong University of Science and Technology. My master's research was supervised by Prof. Yuanzheng Li. My research focuses on optimization in renewable power systems, particularly learning-based methods for the coordinated operation of data center–power system networks and for scheduling electric vehicle charging.
 
-#### Email  
+<!-- #### Email  
 - [duanjuntao1@outlook.com](mailto:duanjuntao1@outlook.com)
-- [jt.duan@my.cityu.edu.hk](mailto:jt.duan@my.cityu.edu.hk)
+- [jt.duan@my.cityu.edu.hk](mailto:jt.duan@my.cityu.edu.hk) -->
 
 #### Education  
 - **City University of Hong Kong**, Ph.D. in Electrical Engineering (January 2026–Present)
