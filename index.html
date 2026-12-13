@@ -35,7 +35,7 @@ layout: null
 
     <!-- Core theme CSS (includes Bootstrap)-->
     <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
+    <link type="text/css" href="static/css/main.css?v=profile-links" rel="stylesheet" />
 
     <noscript>
         <style>
@@ -83,23 +83,34 @@ layout: null
 
     <div class="top-section" style="background-image: url('static/assets/img/background.jpeg');" aria-hidden="true"></div>
 
-    <!-- Photo -->
-    <div class="container px-5">
-        <div id="avatar">
-            <img class="shadow" src="static/assets/img/photo.jpg" alt="Portrait of Juntao Duan">
-        </div>
-    </div>
-    <!-- Photo -->
-
     <main>
         <!-- Home -->
         <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
-            <div class="container px-5">
-                <header>
-                    <h1 id="home-subtitle" class="h2">Juntao Duan&ensp;|&ensp;<span lang="zh">段钧韬</span></h1>
-                </header>
-                <div class="main-body" id="home-md">
+            <div class="container px-5 profile-intro">
+                <div id="avatar" class="profile-photo">
+                    <img class="shadow" src="static/assets/img/photo.jpg" alt="Portrait of Juntao Duan">
+                    <div class="profile-links" role="group" aria-label="Profile links">
+                        <a class="profile-link" href="mailto:duanjuntao1@outlook.com" aria-label="Email Juntao Duan" title="Email">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="m4 7 8 6 8-6"/>
+                            </svg>
+                        </a>
+                        <a class="profile-link" href="https://scholar.google.com.hk/citations?user=Qjt-0hIAAAAJ&amp;hl=zh-CN" aria-label="Juntao Duan on Google Scholar" title="Google Scholar">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <path d="m2 9 10-5 10 5-10 5-10-5Z"/>
+                                <path d="M6 11v5c3 2.7 9 2.7 12 0v-5M22 9v6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="profile-copy">
+                    <header>
+                        <h1 id="home-subtitle" class="h2">Juntao Duan&ensp;|&ensp;<span lang="zh">段钧韬</span></h1>
+                    </header>
+                    <div class="main-body" id="home-md">
 {{ home_source | markdownify }}
+                    </div>
                 </div>
             </div>
         </section>
